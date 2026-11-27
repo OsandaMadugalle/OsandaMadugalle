@@ -15,7 +15,7 @@
 
 ## About
 
-3rd-year BSc (Hons) Information Technology student specializing in Data Science at SLIIT (Oct 2023 – present). Focused on machine learning, MLOps, and building data-driven applications — from statistical modeling to deploying production ML systems.
+BSc (Hons) Information Technology student specializing in Data Science at SLIIT (Oct 2023 – present). Focused on machine learning, MLOps, and building data-driven applications — from statistical modeling to deploying production ML systems.
 
 ---
 
