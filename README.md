@@ -38,7 +38,7 @@ I'm a **BSc (Hons) Information Technology undergraduate specialising in Data Sci
 
 I enjoy building solutions across the full technology stack, from machine learning models and business intelligence pipelines to production-ready web and mobile applications.
 
-- 🎓 **Education:** BSc (Hons) IT, Data Science | SLIIT (2023 – Present)
+- 🎓 **Education:** BSc (Hons) IT, Data Science | SLIIT (2024 – Present)
 - 💼 **Currently:** Software Engineering Intern at ColtexBiz
 - 🤖 **Interests:** Machine Learning, MLOps, Agentic AI & Data Engineering
 - 📊 **Experience:** Predictive Modelling, Business Intelligence & Data Analytics
