@@ -9,7 +9,7 @@ Building intelligent, data-driven solutions and real-world applications.
 
 <br/>
 
-<a href="https://osanda-madugalle-portfolio.vercel.app">
+<a href="https://osandamadugalle.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-0a0f1a?style=for-the-badge&logo=googlechrome&logoColor=6fa8be" />
 </a>
 <a href="https://linkedin.com/in/osandamadugalle">
@@ -191,12 +191,22 @@ An interactive Power BI analytics dashboard designed to explore sales performanc
 
 **July 2026 – Present | Hybrid | Matale, Sri Lanka**
 
-Working within a four-member intern team to develop real-world software solutions.
-
-**Key Projects:**
+Worked within a four-member intern team on real-world software solutions, covering documentation, frontend and backend development.
 
 **Income & Expenses Management System**
-- Developing application APIs` `JWT`
+- Built the Auth, Project and Wallet modules: JWT login with Owner/Admin and Accountant roles, project management and wallets.
+- Reworked the Labour module with per-day overtime, payment records, calendar date locking, NIC image upload, OT rate history and partial payments.
+- Enforced multi-tenant data isolation, fixed a dashboard data leak and resolved 17 UI, form and logic issues found during QA.
+- Added email password reset, a Profile page, a Settings page with currency selector, and project financial reporting. Hosted the system on Hostinger.
+
+`React` `TypeScript` `Vite` `React Router` `axios` `JWT` `REST API` `Postman` `curl` `Hostinger`
+
+**Booking System**
+- Wrote the project documentation and Gantt chart.
+- Built the admin console backend: image upload, settings, stats and test-email endpoints, plus login and session handling.
+- Built the admin console frontend: dashboard with occupancy chart, bookings management, availability grid with date blocking, and rooms, room types, gallery, reviews and messages pages.
+
+`React` `TypeScript` `REST API` `Playwright` `Figma` `draw.io`
 
 ---
 
@@ -235,7 +245,7 @@ Feel free to explore my projects or reach out!
 
 <div align="center">
 
-<a href="https://osanda-madugalle-portfolio.vercel.app">
+<a href="https://osandamadugalle.vercel.app/">
   <img src="https://img.shields.io/badge/Explore_My_Portfolio-0a0f1a?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
